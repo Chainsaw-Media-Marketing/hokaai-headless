@@ -16,6 +16,7 @@ import { trackMetaPixelEvent } from "@/lib/metaPixel"
 
 interface ProductDetailsProps {
   product: Product
+  isSetBox?: boolean
 }
 
 const shouldShowVariantSelector = (variants?: ShopifyVariant[]): boolean => {
@@ -82,7 +83,7 @@ function getDefaultVariantForProduct(product: Product): ShopifyVariant | null {
   return product.variants.find((v) => v.availableForSale) || product.variants[0]
 }
 
-export function ProductDetails({ product }: ProductDetailsProps) {
+export function ProductDetails({ product, isSetBox = false }: ProductDetailsProps) {
   const [selectedVariant, setSelectedVariant] = useState<ShopifyVariant | null>(() =>
     getDefaultVariantForProduct(product),
   )
@@ -297,10 +298,10 @@ export function ProductDetails({ product }: ProductDetailsProps) {
     if (!selectedVariant?.id) return
 
     const attributes: Array<{ key: string; value: string }> = []
-    if (isBulk && householdSize !== "not-specified") {
+    if (isBulk && !isSetBox && householdSize !== "not-specified") {
       attributes.push({ key: "household_size", value: householdSize })
     }
-    if (isHamper && specialRequests.trim().length > 0) {
+    if (isHamper && !isSetBox && specialRequests.trim().length > 0) {
       attributes.push({ key: "special_requests", value: specialRequests.trim() })
     }
     if (isBiltong && moisturePreference) {
@@ -439,7 +440,7 @@ export function ProductDetails({ product }: ProductDetailsProps) {
           </>
         )}
 
-        {isBulk && (
+        {isBulk && !isSetBox && (
           <div className="order-7 lg:order-none">
             <label className="text-label text-slate-700 mb-3 flex items-center gap-2">
               Household size (optional)
@@ -478,7 +479,7 @@ export function ProductDetails({ product }: ProductDetailsProps) {
           </div>
         )}
 
-        {isHamper && (
+        {isHamper && !isSetBox && (
           <div className="order-7 lg:order-none">
             <label className="text-label text-slate-700 mb-3 block">Special requests (optional)</label>
             <textarea

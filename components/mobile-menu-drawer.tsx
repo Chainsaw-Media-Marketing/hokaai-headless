@@ -49,6 +49,8 @@ const BUTCHERY_VIEW_ALL_URLS: Record<string, string> = {
   Sosaties: getViewAllUrlFromMapping("View All Sosaties"),
   "Bacon Rashers & Ham": getViewAllUrlFromMapping("View All Bacon Rashers & Ham"),
   "Hampers & Value Packs": getViewAllUrlFromMapping("View All Hampers & Value Packs"),
+  // TEMPORARY: Christmas Meat Box, remove after 24 Dec 2026
+  "Christmas Meat Box": "/products/christmas-meat-box",
 }
 
 const OTHER_COLLECTION_URLS: Record<string, string> = {
