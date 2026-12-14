@@ -386,6 +386,8 @@ const rawNavigationItems: NavItem[] = [
               { title: "Meat Hamper – Super Pack", href: "/products/meat-hamper-super-pack" },
               { title: "Meat Hamper – Sweep", href: "/products/meat-hamper-sweep" },
               { title: "Meat Hamper – Voortrekker", href: "/products/meat-hamper-voortrekker" },
+              // TEMPORARY: Christmas Meat Box, remove after 24 Dec 2026
+              { title: "Christmas Meat Box", href: "/products/christmas-meat-box" },
             ],
           },
         ],

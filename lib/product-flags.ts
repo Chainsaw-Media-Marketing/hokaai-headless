@@ -35,6 +35,18 @@ export function isBulkProduct(product: Product, collectionHandle?: string): bool
 }
 
 /**
+ * Determines if a product is a fixed "set box" (Shopify tag "set-box", case-insensitive).
+ * Set boxes hide the Household size and Special requests fields.
+ *
+ * @param tags - The raw Shopify product tags
+ * @returns true if the product has the "set-box" tag
+ */
+export function isSetBoxProduct(tags: string[] | null | undefined): boolean {
+  if (!Array.isArray(tags)) return false
+  return tags.some((tag) => typeof tag === "string" && tag.trim().toLowerCase() === "set-box")
+}
+
+/**
  * Validates and normalizes a household size value.
  * Returns the value if it's in the allowed set, otherwise returns null.
  *

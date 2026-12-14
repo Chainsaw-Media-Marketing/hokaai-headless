@@ -10,6 +10,7 @@ import { notFound } from "next/navigation"
 import { shopifyFetch } from "@/lib/shopify"
 import { PRODUCT_BY_HANDLE, PRODUCTS_BY_TAGS } from "@/lib/queries"
 import { mapShopifyProductToProduct } from "@/lib/map"
+import { isSetBoxProduct } from "@/lib/product-flags"
 
 interface ShopifyProductResponse {
   product: {
@@ -17,6 +18,7 @@ interface ShopifyProductResponse {
     title: string
     handle: string
     descriptionHtml: string
+    tags?: string[]
     images: {
       edges: Array<{
         node: {
@@ -188,7 +190,7 @@ export default async function ProductPage(props: { params: Promise<{ handle: str
           <ProductGallery product={product} />
 
           {/* Product Details */}
-          <ProductDetails product={product} />
+          <ProductDetails product={product} isSetBox={isSetBoxProduct(shopifyProduct.tags)} />
         </div>
 
         {/* Suggested Add-ons */}

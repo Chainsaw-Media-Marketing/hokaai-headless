@@ -268,6 +268,8 @@ export const menuProducts = {
     { title: "Meat Hamper – Super Pack", handle: "meat-hamper-super-pack" },
     { title: "Meat Hamper – Sweep", handle: "meat-hamper-sweep" },
     { title: "Meat Hamper – Voortrekker", handle: "meat-hamper-voortrekker" },
+    // TEMPORARY: Christmas Meat Box, remove after 24 Dec 2026
+    { title: "Christmas Meat Box", handle: "christmas-meat-box" },
   ],
 } as const
 

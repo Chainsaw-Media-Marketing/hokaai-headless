@@ -78,6 +78,7 @@ export const PRODUCT_BY_HANDLE = `
       title
       handle
       descriptionHtml
+      tags
       images(first: 10) {
         edges {
           node {
