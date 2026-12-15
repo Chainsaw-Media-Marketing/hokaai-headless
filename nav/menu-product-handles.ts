@@ -184,8 +184,6 @@ export const menuProducts = {
     { title: "Chutney Boerewors", handle: "chutney-boerewors" },
     { title: "Double Tangy Cheesegriller", handle: "double-tangy-cheesegriller" },
     { title: "Thin Double Tangy Cheesegriller", handle: "thin-double-tangy-cheesegriller" },
-    { title: "Thick Cheese Wors", handle: "thick-cheese-wors" },
-    { title: "Thin Cheese Wors", handle: "thin-cheese-wors" },
     { title: "Just Beef Boerewors", handle: "just-beef-boerewors" },
     { title: "Thin Just Beef Boerewors", handle: "thin-just-beef-boerewors" },
     { title: "Thin Sheep Boerewors", handle: "thin-sheep-boerewors" },
