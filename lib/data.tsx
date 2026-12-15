@@ -295,8 +295,6 @@ const rawNavigationItems: NavItem[] = [
               { title: "Chutney Boerewors", href: "/products/chutney-boerewors" },
               { title: "Double Tangy Cheesegriller", href: "/products/double-tangy-cheesegriller" },
               { title: "Thin Double Tangy Cheesegriller", href: "/products/thin-double-tangy-cheesegriller" },
-              { title: "Thick Cheese Wors", href: "/products/thick-cheese-wors" },
-              { title: "Thin Cheese Wors", href: "/products/thin-cheese-wors" },
               { title: "Just Beef Boerewors", href: "/products/just-beef-boerewors" },
               { title: "Thin Just Beef Boerewors", href: "/products/thin-just-beef-boerewors" },
               { title: "Thin Sheep Boerewors", href: "/products/thin-sheep-boerewors" },
